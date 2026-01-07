@@ -1,0 +1,21 @@
+error-codes:
+  codes:
+    R_000:
+      message: "Internal server error"
+      status: 500
+
+    R_001:
+      message: "Customer not present"
+      status: 404
+
+    R_002:
+      message: "Invalid input provided"
+      status: 400
+
+    R_003:
+      message: "Post not found for given id"
+      status: 500
+
+    R_004:
+      message: "Post not found for given id"
+      status: 500

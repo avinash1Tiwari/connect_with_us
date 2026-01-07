@@ -1,0 +1,57 @@
+{
+  "info": {
+    "_postman_id": "ef3d67f8-f4e7-4a27-b4bc-c771667f4a92",
+    "name": "post-service",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "New Request",
+      "id": "4dd64049-2e1a-49d4-8439-e79f056ef5fb",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": ""
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "New Request Copy",
+      "id": "76c42cf1-1671-458f-b590-68b3c8467333",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": ""
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "create",
+      "id": "0d63e23f-89c4-405a-a794-12928795f9d1",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": ""
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "likes",
+      "id": "a4415518-3346-4e62-88b6-875a84336c7e",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": ""
+        }
+      },
+      "response": []
+    }
+  ]
+}
