@@ -14,7 +14,7 @@
 	<parent>
 		<groupId>org.springframework.boot</groupId>
 		<artifactId>spring-boot-starter-parent</artifactId>
-		<version>4.0.1</version>
+		<version>3.5.5</version>
 		<relativePath/>
 	</parent>
 
@@ -25,43 +25,44 @@
 
 	<properties>
 		<java.version>21</java.version>
+		<spring-cloud.version>2025.0.0</spring-cloud.version>
 	</properties>
 
-	<!-- Shared dependency versions -->
 	<dependencyManagement>
 		<dependencies>
-					<dependency>
-						<groupId>com.avinash.linkedIn</groupId>
-						<artifactId>common-module</artifactId>
-						<version>0.0.1-SNAPSHOT</version>
-					</dependency>
+			<!-- Spring Cloud BOM -->
 			<dependency>
-				<groupId>org.springframework.boot</groupId>
-				<artifactId>spring-boot-starter-web</artifactId>
-				<version>4.0.1</version>
+				<groupId>org.springframework.cloud</groupId>
+				<artifactId>spring-cloud-dependencies</artifactId>
+				<version>${spring-cloud.version}</version>
+				<type>pom</type>
+				<scope>import</scope>
 			</dependency>
+
+			<!-- Common module -->
 			<dependency>
-				<groupId>org.springframework.boot</groupId>
-				<artifactId>spring-boot-starter-data-jpa</artifactId>
-				<version>4.0.1</version>
+				<groupId>com.avinash.linkedIn</groupId>
+				<artifactId>common-module</artifactId>
+				<version>0.0.1-SNAPSHOT</version>
 			</dependency>
-			<dependency>
-				<groupId>org.springframework.boot</groupId>
-				<artifactId>spring-boot-starter-actuator</artifactId>
-				<version>4.0.1</version>
-			</dependency>
+
+			<!-- PostgreSQL -->
 			<dependency>
 				<groupId>org.postgresql</groupId>
 				<artifactId>postgresql</artifactId>
 				<version>42.6.0</version>
 				<scope>runtime</scope>
 			</dependency>
+
+			<!-- Lombok -->
 			<dependency>
 				<groupId>org.projectlombok</groupId>
 				<artifactId>lombok</artifactId>
 				<version>1.18.30</version>
 				<optional>true</optional>
 			</dependency>
+
+			<!-- ModelMapper -->
 			<dependency>
 				<groupId>org.modelmapper</groupId>
 				<artifactId>modelmapper</artifactId>

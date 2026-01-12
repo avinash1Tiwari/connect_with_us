@@ -1,0 +1,33 @@
+{
+  "info": {
+    "_postman_id": "713b6a61-8487-4be1-bf7a-a235a72fab42",
+    "name": "ums-service",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "signup",
+      "id": "0ec8f113-2ddd-40fc-b9f2-87687c5af7f3",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": ""
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "New Request",
+      "id": "c5e7edbc-f14a-4df6-8e5d-40f72370055d",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": ""
+        }
+      },
+      "response": []
+    }
+  ]
+}
